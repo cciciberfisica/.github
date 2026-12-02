@@ -15,6 +15,12 @@ El **CCIC** diseña, implementa y mantiene sus propias herramientas computaciona
 
 ---
 
+## Publications and Pre-prints
+
+- **A Real-Plane Geometric Picture for Complex Zeros and Critical Points of Real Polynomials up to Degree Four** (F. A. Quiñonez Granados, 2026) — [Zenodo DOI](https://doi.org/10.5281/zenodo.24751828)
+
+---
+
 ## Líneas de Investigación y Desarrollo
 
 * **Matemáticas Puras y Verificación Formal:** Formalización rigurosa de teoremas clásicos y modernos, álgebra abstracta, matemáticas de la IA, análisis y especificación verificada de sistemas concurrentes y protocolos críticos mediante **Lean 4** y **TLA+**.
