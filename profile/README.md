@@ -1,4 +1,4 @@
-# Centro Colombiano para la Investigación Ciberfísica (CCIC)
+-+# Centro Colombiano para la Investigación Ciberfísica (CCIC)
 
 [![Sede](https://img.shields.io/badge/Sede-Santa_Marta%2C_Colombia-003893?style=flat-square)](https://github.com/cciciberfisica)
 [![Física de Altas Energías](https://img.shields.io/badge/Física_de_Altas_Energías-C%2B%2B17_%7C_CERN_ROOT_%7C_IA_Generativa-1f2937?style=flat-square)](https://github.com/cciciberfisica)
@@ -17,7 +17,8 @@ El **CCIC** diseña, implementa y mantiene sus propias herramientas computaciona
 
 ## Publications and Pre-prints
 
-- **A Real-Plane Geometric Picture for Complex Zeros and Critical Points of Real Polynomials up to Degree Four** (F. A. Quiñonez Granados, 2026) — [Zenodo DOI](https://doi.org/10.5281/zenodo.24751828)
+- *A Real-Plane Geometric Picture for Complex Zeros and Critical Points of Real Polynomials up to Degree Four* (F. A. Quiñonez Granados, 2026a) Zenodo Preprint. DOI:[10.5281/zenodo.24751828](https://doi.org/10.5281/zenodo.24751828)
+- *A Real-Plane Geometric Picture for Complex Critical Points of Real Polynomials of Arbitrary Degree* (F. A. Quiñonez Granados, 2026b) Zenodo Preprint. DOI: [10.5281/zenodo.24876581](https://doi.org/10.5281/zenodo.24876581)
 
 ---
 
